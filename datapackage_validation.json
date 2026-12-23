@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 2.708,
+  "time": 1.896,
   "errors": [],
   "tasks": [
     {
@@ -53,13 +53,13 @@
         "scheme": "file",
         "title": "Lesão Corporal Consumado",
         "stats": {
-          "hash": "87de024b2ae5e4d928fa5d7bfdaf9f24",
-          "bytes": 10568938,
+          "hash": "24cf1bc70fdfff7fdd63c99e9ae3fd78",
+          "bytes": 12495226,
           "fields": 8,
-          "rows": 149275
+          "rows": 152687
         }
       },
-      "time": 2.699,
+      "time": 1.888,
       "scope": [
         "hash-count-error",
         "byte-count-error",
